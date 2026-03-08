@@ -1,0 +1,2 @@
+# Employee Management System
+# Python 3.7+ required. Tkinter and SQLite are included in standard library.
